@@ -1,3 +1,16 @@
-Hallo!!!
-Hayotxon
-Muhammadaligit
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="">
+        <meta name="viewpoint" content="width=dev"
+    </head>
+    <body>
+        <h2>
+            Hallo
+            <p>test123
+                
+            </p>
+        </h2>
+    </body>
+</html>
